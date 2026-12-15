@@ -28,12 +28,12 @@ h1{font-family:var(--display);font-weight:700;font-size:clamp(28px,3.2vw,50px);l
 .sub{color:var(--muted);margin:.4em 0 0}
 .tools{display:flex;gap:8px;flex-wrap:wrap}
 button{font:inherit;color:inherit;cursor:pointer}
-.btn{background:var(--btn);border:1px solid var(--btn-line);border-radius:999px;padding:.4em 1em;font-size:.85em;min-height:40px}
+.btn{background:var(--btn);border:1px solid var(--btn-line);border-radius:999px;padding:.4em 1em;font-size:.85em;min-height:44px}
 .btn:hover{border-color:var(--fg)}.btn[aria-pressed=true]{background:var(--fg);color:#FBF8F2;border-color:var(--fg)}
 .btn:disabled{opacity:.4;cursor:default}
 :focus-visible{outline:3px solid var(--fg);outline-offset:2px}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:clamp(12px,1.5vw,22px)}
-.ct{font-size:1.25em;margin:0}.cs{margin:.1em 0 .6em;color:var(--muted)}body.beamer .ct{font-size:1.3em}body.beamer .cs{margin-bottom:.2em}
+.ct{font-size:1.25em;margin:0}.cs{margin:.1em 0 .6em;color:var(--muted)}
 #chart{display:block;width:100%;touch-action:manipulation;cursor:crosshair;user-select:none;-webkit-user-select:none}
 #chart text{font-family:var(--mono);fill:var(--muted)}
 #chart .pin{cursor:pointer}#chart .pin text{font-family:var(--display);font-weight:700;fill:var(--fg)}
@@ -41,14 +41,16 @@ button{font:inherit;color:inherit;cursor:pointer}
 .read output{font-family:var(--display);font-weight:700;font-size:1.25em;min-width:9.5em}
 .read .msg{flex:1 1 16em}.read .msg.on{background:var(--hl);border-radius:4px;padding:.2em .6em}
 .step{display:flex;gap:6px}.step .btn{min-width:44px;padding:.2em .6em}
-.gsw{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px;font-size:.85em}.gsw button{border:2px solid;border-radius:6px;min-width:44px;min-height:40px;font-family:var(--display);font-weight:700;padding:0 .7em}.gsw button[data-g=""]{background:var(--btn);border-color:var(--btn-line)}.gsw button[aria-pressed=true]{outline:3px solid var(--fg);outline-offset:1px}
+.gsw{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px;font-size:.85em}.gsw button{border-width:2px;border-style:solid;border-radius:6px;min-width:44px;min-height:44px;font-family:var(--display);font-weight:700;padding:0 .7em}.gsw button[data-g=""]{background:var(--btn);border-color:var(--btn-line)}.gsw button[aria-pressed=true]{outline:3px solid var(--fg);outline-offset:1px}
 .chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17.5em),1fr));gap:8px}
 .chip{display:flex;align-items:center;gap:.6em;text-align:left;background:#fff;border:1px solid var(--line);border-radius:8px;padding:.4em .6em;min-height:48px;font-size:.9em;line-height:1.3}
 .chip:hover{border-color:var(--fg)}
 .no{flex:none;width:2em;height:2em;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:700;border:2px solid;line-height:1}
 .chip .yr{margin-left:auto;font-weight:600;white-space:nowrap}
 .chip[aria-pressed=true]{border-color:var(--fg);box-shadow:inset 0 0 0 1px var(--fg);background:var(--hl)}
-.chips.filter .chip:not(.mine){opacity:.45}
+.chips.filter .chip:not(.mine){display:none}.chips.filter{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:760px){.chips.filter{grid-template-columns:1fr}}
+.chip>span:nth-child(2){min-width:0;-webkit-hyphens:auto;hyphens:auto}
+.beg{margin:.1em 0 .3em;font-size:.85em;color:var(--muted)}.lf{margin:0 0 10px;padding:.5em .8em;border-left:4px solid var(--accent);background:#fff;border-radius:0 6px 6px 0;max-width:none}.lf b{font-family:var(--display)}
 .gA{background:var(--A);border-color:var(--Al)}.gB{background:var(--B);border-color:var(--Bl)}.gC{background:var(--C);border-color:var(--Cl)}.gD{background:var(--D);border-color:var(--Dl)}.gE{background:var(--E);border-color:var(--El)}
 .src{font-size:.8em;color:var(--muted);margin:14px 0 0;max-width:90ch}
 a{color:var(--accent-ink);text-underline-offset:.2em}
@@ -61,34 +63,35 @@ ol,ul{padding-left:1.4em;margin:.4em 0 1em}li{margin:.4em 0}
 h3{font-family:var(--display);font-size:1.2em;margin:1.6em 0 .5em}
 mark{background:var(--hl);color:inherit;padding:0 .2em;border-radius:2px}
 .groups{border-top:1px solid var(--line)}
-.grp{display:grid;grid-template-columns:7.5em minmax(0,1fr) minmax(0,1.25fr) auto;gap:8px 24px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.grp{display:grid;grid-template-columns:7.5em minmax(0,1fr) minmax(0,1.9fr) auto;gap:8px 24px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
 .grp.sel{background:var(--panel);box-shadow:-14px 0 0 var(--panel),14px 0 0 var(--panel)}
-.grp h4{font-family:var(--display);font-size:1.15em;margin:0;display:inline-block;justify-self:start;border:2px solid;border-radius:6px;padding:.1em .5em}
+.grp h3{font-size:1.15em;margin:0;display:inline-block;justify-self:start;border:2px solid;border-radius:6px;padding:.1em .5em}
 .grp ul{list-style:none;padding:0;margin:0}.grp li{margin:0 0 .3em;display:grid;grid-template-columns:1.7em 1fr}
-.grp li b{font-family:var(--display)}.grp p{margin:0}
+.grp li b{font-family:var(--display)}.grp p{margin:0 0 .5em}.groups.one .grp:not(.sel){display:none}
 .chain{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin:.6em 0 1em;padding:0;list-style:none}
 .chain li{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:.7em .8em;margin:0;font-size:.92em}
 .chain li+li::before{content:"→";position:absolute;left:-22px;top:50%;transform:translateY(-50%);font-weight:600;font-size:1.2em;color:var(--accent-ink)}
 .chain b{display:block;font-family:var(--display);font-size:1.05em}
-@media(max-width:980px){.grp{grid-template-columns:1fr auto}.grp h4{grid-row:1}.grp .btn{grid-row:1;grid-column:2}.grp ul,.grp p{grid-column:1/-1}}
+@media(max-width:980px){.grp{grid-template-columns:1fr auto}.grp h3{grid-row:1}.grp .btn{grid-row:1;grid-column:2}.grp ul,.grp .gq{grid-column:1/-1}}
 @media(max-width:760px){.chain{grid-template-columns:1fr;gap:24px}.chain li+li::before{content:"↓";left:50%;top:-25px;transform:translateX(-50%)}}
-body.beamer .task,body.beamer .src,body.beamer .sub{display:none}
-body.beamer .wrap{max-width:none;padding-block:12px 16px}body.beamer header{margin-bottom:10px}
-body.beamer h1{font-size:clamp(24px,2.2vw,40px)}
-body.beamer .chips{grid-template-columns:repeat(auto-fill,minmax(min(100%,15em),1fr));gap:6px}
-body.beamer .chips.filter .chip:not(.mine){display:none}body.beamer .gsw{margin:0 0 8px}body.beamer .read{margin:2px 0 6px}
-body.beamer .chip{min-height:40px;font-size:.82em;padding:.2em .5em}
+body.beamer{font-size:clamp(15px,min(1.55vw,2.9vh),34px)}
+body.beamer .task,body.beamer .src,body.beamer .sub,body.beamer .cs,body.beamer header h1{display:none}
+body.beamer .wrap{max-width:none;padding:8px 24px 8px}body.beamer header{margin:0 0 8px;min-height:44px;border:0;padding:0;justify-content:flex-end}
+body.beamer .tools .btn{font-size:16px;min-height:36px}
+body.beamer .panel{padding:10px 18px}body.beamer .ct{font-size:1.2em}body.beamer .beg{font-size:.8em;margin:0}
+body.beamer .read{margin:2px 0 6px;min-height:0}@media(min-width:761px){body.beamer .wrap{position:relative}body.beamer .gsw{position:absolute;top:8px;left:24px;margin:0;font-size:16px}}body.beamer .lf{margin:0 0 6px}body.beamer .lf{padding:.25em .7em;line-height:1.35}
+body.beamer .chips{gap:6px}body.beamer .chip{min-height:0;font-size:.88em;padding:.3em .5em}
 dialog{border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--fg);padding:24px;text-align:center;max-width:min(92vw,620px)}
 dialog::backdrop{background:rgba(47,59,73,.6)}dialog svg{width:min(70vw,62vh,480px);height:auto;display:block;margin:0 auto 12px}
 dialog p{margin:0 0 16px;font-weight:600;overflow-wrap:anywhere}
-@media print{.tools,.read,.grp .btn{display:none}}
+@media print{#chart{height:auto!important}.chain,.grp{break-inside:avoid}.tools,.read,.grp .btn{display:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
   <div><h1>Warum ging es auf und ab?</h1>
-  <p class="sub">Geo Spots 7/8, Kapitel 2.5: Wachstum und Konjunktur</p></div>
+  <p class="sub">Wählt eure Gruppe, recherchiert drei Ereignisse und erklärt, was sie mit der Kurve zu tun haben. <a href="#auftrag">Zum Auftrag ↓</a></p></div>
   <div class="tools"><button class="btn" id="qrb">QR-Code</button><button class="btn" id="beam" aria-pressed="false">Präsentationsansicht</button></div>
 </header>
 
@@ -97,36 +100,43 @@ dialog p{margin:0 0 16px;font-weight:600;overflow-wrap:anywhere}
   <h2 class="ct">Wirtschaftswachstum in Österreich in Prozent, 1963 bis 2025</h2>
   <p class="cs">Um so viel ist das reale BIP im Vergleich zum Vorjahr gewachsen (+) oder geschrumpft (−).</p>
   <svg id="chart" role="img" aria-label="Liniendiagramm: reales BIP-Wachstum in Österreich in Prozent, 1963 bis 2025"></svg>
+  <p class="beg">Jede Nummer steht beim Beginn des Ereignisses. Die Wirkung kommt oft erst später.</p>
   <div class="read">
     <output id="out" aria-live="polite"></output>
     <div class="step"><button class="btn" id="prev" aria-label="Ein Jahr zurück">◀</button><button class="btn" id="next" aria-label="Ein Jahr vor">▶</button></div>
-    <div class="msg" id="msg"></div>
+    <div class="msg" id="msg" aria-live="polite"></div>
   </div>
   <div class="gsw" id="gsw" role="group" aria-label="Ereignisse einer Gruppe hervorheben"></div>
+  <p class="lf" id="lf" hidden></p>
   <div class="chips" id="chips"></div>
-  <p class="src">Jede Nummer steht bei dem Jahr, in dem das Ereignis beginnt. Wie lange es dauert, seht ihr, wenn ihr die Nummer antippt. Daten: 1963 bis 1995 <a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AT">Weltbank</a>, 1996 bis 2025 <a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=de">Eurostat</a>, Stand Dezember 2026. Einzelne Werte weichen von der Grafik im Buch (S. 38) ab, weil das BIP auch Jahre später noch neu berechnet wird.</p>
+  <p class="src">Die Nummern sind dieselben wie im Buch (Geo Spots 7/8, S. 38). Daten: 1963 bis 1995 <a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AT">Weltbank</a>, 1996 bis 2025 <a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=de">Eurostat</a>, Stand Dezember 2026. Einzelne Werte weichen von der Grafik im Buch (S. 38) ab, weil das BIP auch Jahre später noch neu berechnet wird.</p>
 </div>
 
 <section class="task">
-  <h2>1. Recherchieren</h2>
-  <p class="time">Jede Gruppe übernimmt drei Ereignisse</p>
+  <h2 id="auftrag">1. Recherchieren</h2>
+  <p class="time">Jede Gruppe übernimmt drei Ereignisse und beantwortet am Ende ihre Leitfrage</p>
   <div class="groups" id="groups"></div>
   <div class="cols"><div>
   <h3>Das findet ihr zu jedem Ereignis heraus</h3>
+  <p>Teilt die drei Ereignisse auf und erklärt sie einander danach.</p>
   <ol>
-    <li>Was ist passiert? Wo und wer war beteiligt?</li>
-    <li>Auf welchem Weg hat das Österreichs Wirtschaft erreicht? Denkt an Ölpreis, Exporte, Banken und Kredite, Wechselkurse, Konsum oder Staatsausgaben.</li>
-    <li>Was macht die Kurve im selben Jahr und im Jahr danach?</li>
-    <li>Wie haben Regierung oder Zentralbank reagiert?</li>
+    <li>Was ist wann und wo passiert? Wer war beteiligt?</li>
+    <li>Wie hat sich das auf die österreichische Wirtschaft ausgewirkt, falls überhaupt? Denkt an Ölpreis, Exporte, Banken und Kredite, Wechselkurse, Konsum oder Staatsausgaben.</li>
+    <li>Passt der Verlauf der Kurve dazu, auch in den zwei, drei Jahren danach? Was ist in diesen Jahren sonst noch passiert, das die Wirtschaft bewegt hat?</li>
+    <li>Wie hat Österreich reagiert (Regierung, Nationalbank, ab 1999 die EZB)? Findet ihr nichts, schreibt das dazu.</li>
   </ol>
-  <p>Am Ende könnt ihr erklären, warum die Kurve nach dem Ereignis so verlaufen ist. Nicht jedes Ereignis hinterlässt eine Spur in der Kurve. Findet ihr keine, ist auch das ein Ergebnis. Erklärt dann, warum.</p>
+  <p>Ein Ereignis ist nicht schuld, nur weil es im selben Jahr passiert ist. Manche Ereignisse hinterlassen gar keine Spur in der Kurve; dann erklärt ihr, warum.</p>
+  <h3>Das haltet ihr fest</h3>
+  <p>Zu jedem Ereignis eine Kette wie im Beispiel unten, in Stichworten und mit euren Quellen. Sie ist eure Unterlage für die Präsentation. Eigene Folien braucht ihr nicht.</p>
   </div><div>
   <h3>Quellen</h3>
   <ul>
-    <li>Mindestens zwei verschiedene Quellen pro Ereignis. Schreibt Titel und Link auf.</li>
-    <li>Für Österreich: <a href="https://www.wifo.ac.at/publication/52308/">100 Jahre österreichische Wirtschaft</a> (WIFO, bis 2018; PDF öffnen und mit der Suchfunktion nach eurem Ereignis suchen) und das <a href="https://hdgoe.at/">Haus der Geschichte Österreich</a>.</li>
-    <li>Für Begriffe und Hintergründe: <a href="https://www.bpb.de/kurz-knapp/lexika/lexikon-der-wirtschaft/">Lexikon der Wirtschaft</a> (Bundeszentrale für politische Bildung).</li>
-    <li>Vorsicht bei den Golfkriegen: Hier zählen wir drei. Viele englische Quellen nennen erst unseren zweiten Golfkrieg „First Gulf War“.</li>
+    <li>Mindestens zwei Quellen pro Ereignis, mit Titel und Link. Eine davon soll etwas über Österreich sagen. Findet ihr keine, schreibt das dazu.</li>
+    <li>Die Links bei eurer Gruppe sind der Einstieg, den Rest sucht ihr selbst.</li>
+    <li>Für Nr. 1, 2, 3 und 7: <a href="https://www.wifo.ac.at/wp-content/uploads/upload-8082/wp_2018_570_-1.pdf" target="_blank" rel="noopener">100 Jahre österreichische Wirtschaft</a> (WIFO, PDF), S. 35 und 36, im PDF Seite 39 und 40. Für Nr. 4 sucht darin nach „Große Rezession“.</li>
+    <li>Für Fachbegriffe: <a href="https://www.bpb.de/kurz-knapp/lexika/lexikon-der-wirtschaft/" target="_blank" rel="noopener">Lexikon der Wirtschaft</a> (bpb, Bundeszentrale für politische Bildung).</li>
+    <li>Wir zählen drei Golfkriege: Iran und Irak (Nr. 10), Irak und Kuwait (Nr. 11), USA und Irak (Nr. 13). Englische Quellen nennen oft erst Nr. 11 „First Gulf War“.</li>
+    <li>Ältere Texte nennen manchmal andere BIP-Werte, weil sie später neu berechnet wurden. Verwendet die Werte aus der Grafik.</li>
   </ul>
   </div></div>
   <h3>So sieht eine Erklärung aus</h3>
@@ -146,38 +156,41 @@ dialog p{margin:0 0 16px;font-weight:600;overflow-wrap:anywhere}
     <li>Öffnet diese Seite am Beamer, schaltet auf „Präsentationsansicht“ und wählt eure Gruppe.</li>
     <li>Erklärt zu jedem Ereignis die Kette vom Ereignis bis zur Kurve.</li>
     <li>Legt euch zum Schluss fest: Welches eurer drei Ereignisse hat die Kurve am stärksten bewegt, und warum?</li>
-    <li>Alle in der Gruppe können alle drei Ereignisse erklären.</li>
+    <li>Beantwortet eure Leitfrage.</li>
+    <li>Bereitet euch so vor, dass jede und jeder von euch alle drei Ereignisse erklären kann. Danach gibt es Fragen an die Gruppe.</li>
   </ul>
 </section>
 </main>
 </div>
-<dialog id="qr" aria-label="QR-Code zu dieser Seite"><svg viewBox="0 0 328 328" class="segno"><g transform="scale(8)"><path fill="#fff" d="M0 0h41v41h-41z"/><path class="qrline" stroke="#2f3b49" d="M2 2.5h7m2 0h2m3 0h1m2 0h1m3 0h1m6 0h1m1 0h7m-37 1h1m5 0h1m2 0h1m1 0h1m2 0h2m1 0h1m2 0h1m1 0h3m1 0h2m2 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m4 0h3m4 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m3 0h1m3 0h2m4 0h5m3 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m3 0h2m2 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h1m7 0h2m2 0h2m2 0h2m1 0h1m2 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h1m1 0h1m1 0h1m4 0h7m2 0h1m-27 1h1m1 0h5m2 0h2m2 0h1m2 0h1m2 0h1m1 0h1m1 0h1m1 0h3m2 0h5m-35 1h5m2 0h2m1 0h2m2 0h2m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m6 0h1m-36 1h1m3 0h3m1 0h9m2 0h1m1 0h1m3 0h4m1 0h7m-36 1h1m1 0h1m3 0h1m2 0h2m1 0h3m3 0h4m1 0h1m1 0h3m3 0h1m3 0h1m-36 1h6m2 0h7m1 0h1m1 0h1m2 0h1m1 0h7m1 0h5m-36 1h5m1 0h1m2 0h1m1 0h1m3 0h1m1 0h3m1 0h3m3 0h1m2 0h1m3 0h1m-36 1h5m1 0h1m1 0h8m2 0h1m1 0h1m1 0h1m1 0h1m1 0h4m1 0h3m1 0h2m-37 1h2m1 0h3m1 0h2m3 0h1m1 0h2m7 0h2m2 0h1m1 0h1m1 0h2m2 0h2m-37 1h1m1 0h5m2 0h2m1 0h3m3 0h5m1 0h7m1 0h1m1 0h2m-36 1h2m2 0h1m2 0h1m2 0h2m1 0h1m1 0h2m4 0h1m3 0h2m1 0h1m2 0h1m1 0h3m-36 1h4m1 0h2m1 0h4m1 0h1m4 0h1m1 0h5m1 0h2m1 0h4m2 0h2m-36 1h1m3 0h1m1 0h1m3 0h1m1 0h2m1 0h1m4 0h1m1 0h1m2 0h1m2 0h2m5 0h1m-37 1h2m2 0h6m2 0h2m3 0h1m4 0h2m1 0h2m2 0h2m1 0h3m-32 1h2m4 0h1m2 0h1m3 0h6m1 0h1m4 0h2m3 0h1m-33 1h2m3 0h2m7 0h3m3 0h1m4 0h2m3 0h3m2 0h1m-37 1h1m3 0h2m1 0h3m1 0h2m4 0h6m3 0h2m1 0h1m1 0h2m2 0h1m-35 1h4m1 0h7m2 0h2m2 0h1m1 0h1m2 0h3m2 0h2m1 0h1m1 0h1m1 0h1m-37 1h1m1 0h4m1 0h1m1 0h1m2 0h2m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m-32 1h1m2 0h1m1 0h2m1 0h3m1 0h1m2 0h3m1 0h1m1 0h1m2 0h1m1 0h2m2 0h2m3 0h2m-37 1h1m3 0h1m7 0h2m1 0h1m3 0h3m2 0h1m1 0h1m1 0h1m2 0h1m3 0h1m-36 1h1m2 0h1m1 0h2m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h3m1 0h8m-28 1h2m2 0h1m3 0h1m1 0h2m2 0h2m3 0h2m3 0h2m1 0h1m-36 1h7m3 0h2m3 0h2m1 0h1m3 0h1m1 0h2m2 0h1m1 0h1m1 0h1m1 0h3m-37 1h1m5 0h1m1 0h4m2 0h1m4 0h1m3 0h1m4 0h1m3 0h2m1 0h2m-37 1h1m1 0h3m1 0h1m1 0h1m2 0h1m3 0h1m2 0h1m1 0h6m1 0h6m1 0h3m-37 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h5m3 0h1m2 0h2m1 0h4m1 0h1m1 0h2m-36 1h1m1 0h3m1 0h1m1 0h1m3 0h1m5 0h1m1 0h3m5 0h1m4 0h1m2 0h1m-37 1h1m5 0h1m2 0h2m2 0h2m1 0h1m4 0h3m2 0h4m2 0h1m3 0h1m-37 1h7m1 0h2m4 0h1m1 0h2m4 0h5m2 0h1m2 0h5"/></g></svg><p>bernhardgmeiner.github.io/magisches-vieleck/konjunktur</p><button class="btn" id="qrc">Schließen</button></dialog>
+<dialog id="qr" aria-label="QR-Code zu dieser Seite"><svg viewBox="0 0 328 328" class="segno"><g transform="scale(8)"><path fill="#fff" d="M0 0h41v41h-41z"/><path class="qrline" stroke="#2f3b49" d="M2 2.5h7m2 0h2m3 0h1m2 0h1m3 0h1m6 0h1m1 0h7m-37 1h1m5 0h1m2 0h1m1 0h1m2 0h2m1 0h1m2 0h1m1 0h3m1 0h2m2 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m4 0h3m4 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m3 0h1m3 0h2m4 0h5m3 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m3 0h2m2 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h1m7 0h2m2 0h2m2 0h2m1 0h1m2 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h1m1 0h1m1 0h1m4 0h7m2 0h1m-27 1h1m1 0h5m2 0h2m2 0h1m2 0h1m2 0h1m1 0h1m1 0h1m1 0h3m2 0h5m-35 1h5m2 0h2m1 0h2m2 0h2m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m6 0h1m-36 1h1m3 0h3m1 0h9m2 0h1m1 0h1m3 0h4m1 0h7m-36 1h1m1 0h1m3 0h1m2 0h2m1 0h3m3 0h4m1 0h1m1 0h3m3 0h1m3 0h1m-36 1h6m2 0h7m1 0h1m1 0h1m2 0h1m1 0h7m1 0h5m-36 1h5m1 0h1m2 0h1m1 0h1m3 0h1m1 0h3m1 0h3m3 0h1m2 0h1m3 0h1m-36 1h5m1 0h1m1 0h8m2 0h1m1 0h1m1 0h1m1 0h1m1 0h4m1 0h3m1 0h2m-37 1h2m1 0h3m1 0h2m3 0h1m1 0h2m7 0h2m2 0h1m1 0h1m1 0h2m2 0h2m-37 1h1m1 0h5m2 0h2m1 0h3m3 0h5m1 0h7m1 0h1m1 0h2m-36 1h2m2 0h1m2 0h1m2 0h2m1 0h1m1 0h2m4 0h1m3 0h2m1 0h1m2 0h1m1 0h3m-36 1h4m1 0h2m1 0h4m1 0h1m4 0h1m1 0h5m1 0h2m1 0h4m2 0h2m-36 1h1m3 0h1m1 0h1m3 0h1m1 0h2m1 0h1m4 0h1m1 0h1m2 0h1m2 0h2m5 0h1m-37 1h2m2 0h6m2 0h2m3 0h1m4 0h2m1 0h2m2 0h2m1 0h3m-32 1h2m4 0h1m2 0h1m3 0h6m1 0h1m4 0h2m3 0h1m-33 1h2m3 0h2m7 0h3m3 0h1m4 0h2m3 0h3m2 0h1m-37 1h1m3 0h2m1 0h3m1 0h2m4 0h6m3 0h2m1 0h1m1 0h2m2 0h1m-35 1h4m1 0h7m2 0h2m2 0h1m1 0h1m2 0h3m2 0h2m1 0h1m1 0h1m1 0h1m-37 1h1m1 0h4m1 0h1m1 0h1m2 0h2m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m-32 1h1m2 0h1m1 0h2m1 0h3m1 0h1m2 0h3m1 0h1m1 0h1m2 0h1m1 0h2m2 0h2m3 0h2m-37 1h1m3 0h1m7 0h2m1 0h1m3 0h3m2 0h1m1 0h1m1 0h1m2 0h1m3 0h1m-36 1h1m2 0h1m1 0h2m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h3m1 0h8m-28 1h2m2 0h1m3 0h1m1 0h2m2 0h2m3 0h2m3 0h2m1 0h1m-36 1h7m3 0h2m3 0h2m1 0h1m3 0h1m1 0h2m2 0h1m1 0h1m1 0h1m1 0h3m-37 1h1m5 0h1m1 0h4m2 0h1m4 0h1m3 0h1m4 0h1m3 0h2m1 0h2m-37 1h1m1 0h3m1 0h1m1 0h1m2 0h1m3 0h1m2 0h1m1 0h6m1 0h6m1 0h3m-37 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h5m3 0h1m2 0h2m1 0h4m1 0h1m1 0h2m-36 1h1m1 0h3m1 0h1m1 0h1m3 0h1m5 0h1m1 0h3m5 0h1m4 0h1m2 0h1m-37 1h1m5 0h1m2 0h2m2 0h2m1 0h1m4 0h3m2 0h4m2 0h1m3 0h1m-37 1h7m1 0h2m4 0h1m1 0h2m4 0h5m2 0h1m2 0h5"/></g></svg><p>bernhardgmeiner.github.io/<wbr>magisches-vieleck/<wbr>konjunktur</p><button class="btn" id="qrc">Schließen</button></dialog>
 
 <script>
 const D={1963:4.1,1964:6.1,1965:3.5,1966:5.6,1967:3.0,1968:4.5,1969:6.3,1970:7.1,1971:5.1,1972:6.2,1973:4.9,1974:3.9,1975:-0.4,1976:4.6,1977:5.1,1978:-0.2,1979:5.4,1980:1.7,1981:-0.1,1982:2.0,1983:3.0,1984:0.1,1985:2.5,1986:2.3,1987:1.4,1988:3.3,1989:3.9,1990:4.3,1991:3.4,1992:2.1,1993:0.5,1994:2.4,1995:2.7,1996:2.2,1997:2.1,1998:3.5,1999:3.8,2000:3.2,2001:1.3,2002:1.5,2003:1.1,2004:2.6,2005:2.3,2006:3.3,2007:3.8,2008:1.5,2009:-3.6,2010:1.8,2011:2.9,2012:0.6,2013:-0.3,2014:0.8,2015:1.3,2016:2.1,2017:2.3,2018:2.5,2019:1.8,2020:-6.3,2021:4.9,2022:5.5,2023:-0.7,2024:-0.3,2025:0.7};
-const E={1:"Zweite Energiekrise",2:"Auflösung des Systems von Bretton Woods",3:"Erste Energiekrise",4:"Finanz-, Euro- und Staatsschuldenkrise",5:"Boom der New Economy (Dotcom)",6:"Währungskrisen",7:"Deficit spending und Wirtschaftsaufschwung",8:"Asien- und Russlandkrise",9:"Terroranschläge vom 11. September und Krieg gegen Afghanistan",10:"Erster Golfkrieg",11:"Zweiter Golfkrieg",12:"Atomkatastrophe von Fukushima",13:"Dritter Golfkrieg",14:"Covid-19-Pandemie",15:"Ukraine-Krieg"};
+const E={1:"Zweite Energiekrise",2:"Auflösung des Systems von Bretton Woods",3:"Erste Energiekrise",4:"Finanz-, Euro- und Staatsschuldenkrise",5:"Boom der New Economy (Dotcom)",6:"Währungskrisen in Europa (EWS)",7:"Deficit spending und Wirtschaftsaufschwung",8:"Asien- und Russlandkrise",9:"Terroranschläge vom 11. September und Krieg gegen Afghanistan",10:"Erster Golfkrieg",11:"Zweiter Golfkrieg",12:"Atomkatastrophe von Fukushima",13:"Dritter Golfkrieg",14:"Covid-19-Pandemie",15:"Ukraine-Krieg"};
 const J={1:[1979,1980],2:[1971,1973],3:[1973,1974],4:[2008,2013],5:[1997,2000],6:[1992,1993],7:[1975,0],8:[1997,1998],9:[2001,2001],10:[1980,1988],11:[1990,1991],12:[2011,2011],13:[2003,2003],14:[2020,0],15:[2022,0]};
 const G={
- A:{e:[2,3,7],q:"Mitte der 1970er schrumpft die Wirtschaft und wächst gleich darauf wieder kräftig. Was hat der Staat damit zu tun? Denkt an Keynes."},
+ A:{e:[2,3,7],q:"1975 schrumpft die Wirtschaft, 1976 und 1977 wächst sie wieder kräftig. Wie viel davon ist das Verdienst des Staates, und was hat sonst geholfen?"},
  B:{e:[1,10,11],q:"Alle drei Ereignisse haben mit Öl zu tun. Warum reagiert die Kurve trotzdem so unterschiedlich?"},
- C:{e:[5,6,8],q:"Asien und Russland sind weit weg. Wie kann eine Krise von dort nach Österreich kommen, und ist sie das auch? Sucht bei Nr. 6 nach der Krise des Europäischen Währungssystems (EWS)."},
- D:{e:[4,9,13],q:"Terror, Krieg, Bankenkrise: Was davon trifft Österreichs Wirtschaft am härtesten, und warum gerade das?"},
+ C:{e:[5,6,8],q:"Asien und Russland sind weit weg. Wie kann eine Krise von dort nach Österreich kommen? Ist sie wirklich angekommen, und woran seht ihr das in der Kurve?"},
+ D:{e:[4,9,13],q:"2001 wächst die Wirtschaft kaum, 2009 bricht sie ein. Sind die Anschläge vom 11. September der Grund für das schwache Jahr 2001? Und warum trifft die Finanzkrise Österreich so viel härter?"},
  E:{e:[12,14,15],q:"2022 wächst die Wirtschaft kräftig, obwohl der Ukraine-Krieg beginnt. Danach schrumpft sie zwei Jahre lang. Wie passt das zusammen?"}};
+const Q={"A": {"h": "„Deficit spending“ heißt: Der Staat macht bewusst Schulden, um die Wirtschaft anzukurbeln. Suchwörter: Austrokeynesianismus, Kreisky.", "l": [[2, "Das Ende von Bretton Woods (bpb)", "https://www.bpb.de/themen/wirtschaft/finanzwirtschaft/523383/das-ende-von-bretton-woods-und-flexible-wechselkurse/"], [3, "Die Ölpreiskrisen (Haus der Geschichte Österreich)", "https://hdgoe.at/oelpreiskrisen"], [3, "Als die Energiepreise erstmals explodierten (ORF)", "https://noe.orf.at/magazin/stories/3162393/"], [7, "Das Ende der Sparsamkeit? (Ö1)", "https://oe1.orf.at/artikel/213871/Das-Ende-der-Sparsamkeit"]]}, "B": {"h": "Nr. 1 und Nr. 10 überschneiden sich, ihr dürft sie gemeinsam erklären. Überlegt bei Nr. 11, was 1990 in Europa noch passiert ist.", "l": [[1, "Die Ölpreiskrisen (Haus der Geschichte Österreich)", "https://hdgoe.at/oelpreiskrisen"], [10, "Der Erste Golfkrieg (bpb)", "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/212301/der-erste-golfkrieg-1980-1988/"], [11, "30 Jahre Kuwait-Invasion (ORF)", "https://orf.at/stories/3175422/"]]}, "C": {"h": "1993 war auch Deutschland, Österreichs wichtigster Handelspartner, in einer Rezession. Nach Russland gingen 1997 nur 1,4 Prozent der österreichischen Exporte (WIFO 1998). Schaut bei Nr. 5 auch auf die Zeit nach dem Platzen der Blase 2000/01.", "l": [[5, "Vor zehn Jahren platzte die Dotcom-Blase (Der Standard)", "https://www.derstandard.at/story/1267743758206/geldverbrennung-10-vor-zehn-jahren-platzte-die-dotcom-blase"], [6, "Einführung von EWS und Euro (bpb)", "https://www.bpb.de/themen/wirtschaft/finanzwirtschaft/523384/einfuehrung-von-ews-und-euro/"], [8, "Die Finanzkrise in Russland im Gefolge der Asienkrise (bpb, lang: Einleitung und Schluss reichen)", "https://www.bpb.de/shop/zeitschriften/apuz/25451/die-finanzkrise-in-russland-im-gefolge-der-asienkrise/"]]}, "D": {"h": "Vergleicht in der Kurve 1999, 2000 und 2001: Wann beginnt der Abschwung? Nr. 4 umfasst zwei Krisen, sucht dazu zwei Einbrüche.", "l": [[4, "Österreichs Banken ins Mark getroffen (ORF)", "https://newsv2.orf.at/stories/2402570/"], [4, "Bankenrettung kostete in Österreich zehn, elf Mrd. Euro (ORF)", "https://orf.at/stories/3136781/"], [9, "Auswirkungen des Terrorismus auf die Volkswirtschaften (bpb, lang)", "https://www.bpb.de/shop/zeitschriften/apuz/28565/auswirkungen-des-terrorismus-auf-die-volkswirtschaften-und-die-wirtschaftspolitik/"], [13, "Die bleibenden Folgen von 9/11 (ORF, mit Irakkrieg)", "https://orf.at/stories/3441457/"]]}, "E": {"h": "Sucht bei Nr. 12 nach den Folgen für die Wirtschaft; viele Treffer behandeln nur die Strahlung.", "l": [[12, "Erster Arbeitstag nach dem Tsunami (Ö1)", "https://oe1.orf.at/artikel/272058/Erster-Arbeitstag-nach-dem-Tsunami"], [14, "CoV führte 2020 zu historischem BIP-Einbruch (ORF)", "https://orf.at/stories/3230300/"], [15, "Wirtschaft rutscht in Rezession (ORF, 2023)", "https://orf.at/stories/3333714/"]]}};
 const grp=n=>Object.keys(G).find(k=>G[k].e.includes(+n)),Y0=1963,Y1=2025,KEY="konjunktur-gruppe";
 const span=n=>{const[a,b]=J[n];return !b?"ab "+a:a==b?""+a:(n==5?"ca. ":"")+a+"–"+b};
 let S={g:null},act=null,yr=null;
-try{const g=localStorage.getItem(KEY);if(G[g])S.g=g}catch(e){}
+try{const g=localStorage.getItem(KEY);if(Object.hasOwn(G,g))S.g=g}catch(e){}
 const save=()=>{try{S.g?localStorage.setItem(KEY,S.g):localStorage.removeItem(KEY)}catch(e){}};
 const $=i=>document.getElementById(i),fmt=v=>(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(1).replace(".",",")+" %";
 const svg=$("chart");let X,inv;
 
+const rest=()=>document.querySelector(".wrap").offsetHeight-svg.getBoundingClientRect().height;
 function draw(){
-  const W=Math.max(280,svg.parentNode.clientWidth-parseFloat(getComputedStyle(svg.parentNode).paddingLeft)*2),nar=W<620,beam=document.body.classList.contains("beamer");
-  const fs=beam?17:nar?12:15,L=nar?46:beam?72:62,R=nar?8:16,r=beam?17:nar?11:15;
+  const W=Math.max(240,svg.parentNode.clientWidth-parseFloat(getComputedStyle(svg.parentNode).paddingLeft)*2),nar=W<620,beam=document.body.classList.contains("beamer");
+  const bs=beam&&!nar?Math.max(15,Math.min(innerWidth/72,innerHeight/38)):0,fs=bs||(nar?12:15),L=nar?46:fs*4.3,R=nar?8:bs?bs*1.3:16,r=bs?bs*.98:nar?11:15;
   X=y=>L+(y-Y0)/(Y1-Y0)*(W-L-R);inv=x=>Math.min(Y1,Math.max(Y0,Math.round((x-L)/(W-L-R)*(Y1-Y0)+Y0)));
   const pins=Object.keys(J).map(n=>({n:+n,y:J[n][0]})).sort((a,b)=>a.y-b.y||a.n-b.n),lanes=[];
   for(const p of pins){let x=Math.min(W-r-2,Math.max(r+2,X(p.y))),l=0;while(lanes[l]!==undefined&&x-lanes[l]<2*r+3)l++;lanes[l]=x;p.x=x;p.l=l}
-  const nl=Math.max(2,lanes.length),top=nl*(2*r+5)+8,H=nar?250:beam?Math.max(300,Math.min(innerHeight*.38,W*.3)):Math.max(300,Math.min(430,W*.32)),bot=fs+16,T=top+H+bot;
+  const nl=Math.max(2,lanes.length),top=nl*(2*r+5)+8,H=nar?250:beam?Math.max(140,innerHeight-rest()-top-fs-16-6):Math.max(300,Math.min(430,W*.32)),bot=fs+16,T=top+H+bot;
   const Y=v=>top+(8-v)/16*H;
   svg.setAttribute("viewBox",`0 0 ${W} ${T}`);svg.style.height=T+"px";
   const ys=Object.keys(D).map(Number),pts=ys.map(y=>`${X(y).toFixed(1)},${Y(D[y]).toFixed(1)}`);
@@ -186,38 +199,39 @@ function draw(){
   for(let y=1965;y<=2025;y+=5){const big=y%10==0;s+=`<line x1="${X(y)}" x2="${X(y)}" y1="${top}" y2="${top+H}" stroke="var(--grid)" stroke-width="${big?1.5:.7}"/>`;if(big||!nar)s+=`<text x="${X(y)}" y="${T-6}" text-anchor="${y==2025?"end":"middle"}" ${y==2025?`dx="${fs}"`:""} font-size="${fs*.9}">${y}</text>`}
   const area=`M${X(Y0)},${Y(0)} L${pts.join(" ")} L${X(Y1)},${Y(0)}Z`;
   s+=`<path d="${area}" fill="var(--up)" clip-path="url(#u)"/><path d="${area}" fill="var(--down)" clip-path="url(#d)"/><line x1="${L}" x2="${W-R}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--fg)" stroke-width="1.5"/>`;
-  s+=`<text x="${L+8}" y="${Y(-2)-5}" font-size="${fs}">Wirtschaft schrumpft</text>`+(nar?"":`<text x="${L+8}" y="${Y(0)-8}" font-size="${fs}" style="fill:var(--fg)">Wirtschaft wächst</text>`);
-  if(act&&J[act][1]>J[act][0]){const[a,b]=J[act];s+=`<rect x="${X(a)}" y="${top}" width="${X(b)-X(a)}" height="${H}" fill="var(--${grp(act)})" opacity=".55"/>`}
-  const off=p=>act?act!=p.n:S.g&&grp(p.n)!=S.g;
+  if(H>190)s+=`<text x="${L+8}" y="${Y(-2)-5}" font-size="${fs}">Wirtschaft schrumpft</text>`+(nar?"":`<text x="${L+8}" y="${Y(0)-8}" font-size="${fs}" style="fill:var(--fg)">Wirtschaft wächst</text>`);
+  if(act&&J[act][1]!=J[act][0]){const a=J[act][0],b=J[act][1]||Math.min(Y1,a+3),op=!J[act][1];s+=`<defs><linearGradient id="bg"><stop offset="0" stop-color="#2F3B49" stop-opacity=".17"/><stop offset="1" stop-color="#2F3B49" stop-opacity="${op?0:.17}"/></linearGradient></defs><rect x="${X(a)}" y="${top}" width="${X(b)-X(a)}" height="${H}" fill="url(#bg)"/>`;if(!op)s+=`<line x1="${X(b)}" x2="${X(b)}" y1="${top}" y2="${top+H}" stroke="#2F3B49" stroke-width="1.5" stroke-dasharray="2 3"/>`}
+  const off=p=>act==p.n?0:S.g?grp(p.n)!=S.g:!!act;
   if(yr)s+=`<line x1="${X(yr)}" x2="${X(yr)}" y1="${top}" y2="${top+H}" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="4 4"/>`;
   for(const p of pins)s+=`<g opacity="${off(p)?.22:1}"><line x1="${p.x}" x2="${X(p.y)}" y1="${top-8-p.l*(2*r+5)}" y2="${Y(D[p.y])}" stroke="var(--${grp(p.n)}l)" stroke-width="1.5"/><circle cx="${X(p.y)}" cy="${Y(D[p.y])}" r="4" fill="var(--${grp(p.n)}l)"/></g>`;
-  s+=`<polyline points="${pts.join(" ")}" fill="none" stroke="var(--fg)" stroke-width="${nar?2:2.5}" stroke-linejoin="round"/>`;
+  s+=`<polyline points="${pts.join(" ")}" fill="none" stroke="var(--fg)" stroke-width="${nar?2:bs?bs/5.5:2.5}" stroke-linejoin="round"/>`;
   if(yr)s+=`<circle cx="${X(yr)}" cy="${Y(D[yr])}" r="6" fill="var(--accent)" stroke="#fff" stroke-width="2"/>`;
-  for(const p of pins){const cy=top-8-r-p.l*(2*r+5),g=grp(p.n);s+=`<g class="pin" data-n="${p.n}" opacity="${off(p)?.35:1}"><title>${p.n}: ${E[p.n]}, ${span(p.n)}</title><circle cx="${p.x}" cy="${cy}" r="${r}" fill="var(--${g})" stroke="${act==p.n?"var(--fg)":`var(--${g}l)`}" stroke-width="${act==p.n?3:2}"/><text x="${p.x}" y="${cy+r*.36}" text-anchor="middle" font-size="${r*1.05}">${p.n}</text></g>`}
+  for(const p of pins){const cy=top-8-r-p.l*(2*r+5),g=grp(p.n);s+=`<g class="pin" data-n="${p.n}" opacity="${off(p)?.45:1}"><title>${p.n}: ${E[p.n]}, ${span(p.n)}</title><circle cx="${p.x}" cy="${cy}" r="${r+3}" fill="transparent"/><circle cx="${p.x}" cy="${cy}" r="${r}" fill="var(--${g})" stroke="${act==p.n?"var(--fg)":`var(--${g}l)`}" stroke-width="${act==p.n?3:2}"/><text x="${p.x}" y="${cy+r*.36}" text-anchor="middle" font-size="${r*1.05}">${p.n}</text></g>`}
   svg.innerHTML=s;
 }
 function ui(){
   $("chips").className="chips"+(S.g?" filter":"");
   $("chips").innerHTML=Object.keys(E).map(n=>`<button class="chip${S.g&&grp(n)==S.g?" mine":""}" data-n="${n}" aria-pressed="${act==n}"><span class="no g${grp(n)}">${n}</span><span>${E[n]}</span><span class="yr">${span(n)}</span></button>`).join("");
   document.querySelectorAll("#gsw button").forEach(b=>b.setAttribute("aria-pressed",(S.g||"")==b.dataset.g));
-  document.querySelectorAll(".grp").forEach(e=>{const on=e.dataset.g==S.g;e.classList.toggle("sel",on);const b=e.querySelector("button");b.setAttribute("aria-pressed",on);b.textContent=on?"Unsere Gruppe ✓":"Das sind wir"});
-  $("out").textContent=yr?`${yr}: ${fmt(D[yr])}`:"1963 bis 2025";
+  document.querySelectorAll(".grp").forEach(e=>{const on=e.dataset.g==S.g;e.classList.toggle("sel",on);const b=e.querySelector("button");b.setAttribute("aria-pressed",on);b.textContent=on?"Alle Gruppen":"Das sind wir"});
+  $("out").textContent=!yr?"1963 bis 2025":act&&yr==J[act][0]&&D[yr+1]!==undefined?`${yr}: ${fmt(D[yr])} → ${yr+1}: ${fmt(D[yr+1])}`:`${yr}: ${fmt(D[yr])}`;
   const m=$("msg");m.classList.toggle("on",!!act);m.textContent=act?`Nr. ${act}, ${span(act)}: ${E[act]}`:"Tippt auf eine Nummer oder auf ein Jahr in der Kurve.";
-  $("prev").disabled=!yr||yr==Y0;$("next").disabled=!yr||yr==Y1;
+  $("groups").classList.toggle("one",!!S.g);$("lf").hidden=!S.g;if(S.g)$("lf").innerHTML=`<b>Leitfrage ${S.g}:</b> ${G[S.g].q}`;
+  $("prev").disabled=yr==Y0;$("next").disabled=yr==Y1;
 }
 const all=()=>{ui();draw()};
-function setY(y){yr=y;all()}
+function setY(y){if(act){const[a,b]=J[act];if(y<a-1||y>(b||a)+3)act=null}yr=y;all()}
 function setYc(y){act=null;setY(y)}
 function pick(n){n=+n;if(act===n){act=null;yr=null}else{act=n;yr=J[n][0]}all()}
-svg.addEventListener("click",e=>{const p=e.target.closest(".pin");if(p)return pick(p.dataset.n);const b=svg.getBoundingClientRect();setYc(inv((e.clientX-b.left)*svg.viewBox.baseVal.width/b.width))});
+svg.addEventListener("click",e=>{const p=e.target.closest(".pin");if(p)return pick(p.dataset.n);const near=[...svg.querySelectorAll(".pin")].map(g=>{const r=g.querySelector("circle").getBoundingClientRect();return[Math.hypot(e.clientX-r.x-r.width/2,e.clientY-r.y-r.height/2),g.dataset.n]}).sort((a,b)=>a[0]-b[0])[0];if(near[0]<=22)return pick(near[1]);const b=svg.getBoundingClientRect();setYc(inv((e.clientX-b.left)*svg.viewBox.baseVal.width/b.width))});
 $("chips").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;const n=c.dataset.n;pick(n);document.querySelector(`.chip[data-n="${n}"]`).focus({preventScroll:true});
   if(act&&svg.getBoundingClientRect().top<-60)svg.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});
-$("prev").onclick=()=>setY(yr-1);$("next").onclick=()=>setY(yr+1);
-$("beam").onclick=e=>{const on=document.body.classList.toggle("beamer");e.currentTarget.setAttribute("aria-pressed",on);scrollTo(0,0);draw()};
-$("qrb").onclick=()=>$("qr").showModal();$("qrc").onclick=()=>$("qr").close();
+$("prev").onclick=()=>setY(yr?yr-1:Y1);$("next").onclick=()=>setY(yr?yr+1:Y0);
+$("beam").onclick=e=>{const on=document.body.classList.toggle("beamer");e.currentTarget.setAttribute("aria-pressed",on);e.currentTarget.textContent=on?"Zurück zum Auftrag":"Präsentationsansicht";scrollTo(0,0);draw()};
+$("qrb").onclick=()=>$("qr").showModal();$("qrc").onclick=()=>$("qr").close();$("qr").onclick=e=>{if(e.target===$("qr"))$("qr").close()};
 $("gsw").innerHTML="<span>Gruppe</span>"+Object.keys(G).map(k=>`<button class="g${k}" data-g="${k}">${k}</button>`).join("")+`<button data-g="">Alle</button>`;
 $("gsw").addEventListener("click",e=>{const b=e.target.closest("button");if(b){S.g=b.dataset.g||null;act=yr=null;save();all()}});
-$("groups").innerHTML=Object.entries(G).map(([k,g])=>`<div class="grp" data-g="${k}"><h4 class="g${k}">Gruppe ${k}</h4><ul>${g.e.map(n=>`<li><b>${n}</b><span>${E[n]}</span></li>`).join("")}</ul><p>${g.q}</p><button class="btn">Das sind wir</button></div>`).join("");
+$("groups").innerHTML=Object.entries(G).map(([k,g])=>`<div class="grp" data-g="${k}"><h3 class="g${k}" id="gr${k}">Gruppe ${k}</h3><ul>${g.e.map(n=>`<li><b>${n}</b><span>${E[n]}</span></li>`).join("")}</ul><div class="gq"><p><b>Leitfrage:</b> ${g.q}</p><p><b>Starthilfe:</b> ${Q[k].h}</p><p><b>Zum Einstieg:</b></p><ul class="ql">${Q[k].l.map(x=>`<li><b>${x[0]}</b><a href="${x[2]}" target="_blank" rel="noopener">${x[1]}</a></li>`).join("")}</ul></div><button class="btn" aria-describedby="gr${k}">Das sind wir</button></div>`).join("");
 $("groups").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const k=b.closest(".grp").dataset.g;S.g=S.g==k?null:k;act=yr=null;save();all()});
 addEventListener("resize",draw);all();if(document.fonts)document.fonts.ready.then(draw);
 </script>
