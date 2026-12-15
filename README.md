@@ -14,7 +14,7 @@ Live: https://bernhardgmeiner.github.io/magisches-vieleck/wirtschaftstheorien/
 
 ## Konjunktur (Kapitel 2.5)
 
-Gruppenauftrag „Warum ging es auf und ab?“ – Konjunkturverlauf in Österreich 1963 bis 2025, 15 historische Ereignisse zum Einordnen in die Kurve, Rechercheauftrag für fünf Gruppen und Präsentationsansicht. Ohne Lösungen.
+Gruppenauftrag „Warum ging es auf und ab?“ – Konjunkturverlauf in Österreich 1963 bis 2025, 15 historische Ereignisse an der richtigen Stelle in der Kurve, Rechercheauftrag für fünf Gruppen und Präsentationsansicht. Ohne Erklärungen zu den Ereignissen.
 
 Live: https://bernhardgmeiner.github.io/magisches-vieleck/konjunktur/
 

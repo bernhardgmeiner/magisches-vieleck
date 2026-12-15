@@ -88,45 +88,35 @@ dialog p{margin:0 0 16px;font-weight:600;overflow-wrap:anywhere}
 <header>
   <div><h1>Warum ging es auf und ab?</h1>
   <p class="sub">Österreichs Wirtschaftswachstum von 1963 bis 2025. Geo Spots 7/8, Kapitel 2.5</p></div>
-  <div class="tools"><button class="btn" id="qrb">QR-Code</button><button class="btn" id="beam" aria-pressed="false">Präsentationsansicht</button><button class="btn" id="clear">Alle Nummern entfernen</button></div>
+  <div class="tools"><button class="btn" id="qrb">QR-Code</button><button class="btn" id="beam" aria-pressed="false">Präsentationsansicht</button></div>
 </header>
 
 <main>
 <div class="panel">
   <svg id="chart" role="img" aria-label="Liniendiagramm: reales BIP-Wachstum in Österreich in Prozent, 1963 bis 2025"></svg>
   <div class="read">
-    <output id="out" aria-live="polite">Jahr antippen</output>
-    <div class="step"><button class="btn" id="prev" aria-label="Ein Jahr zurück">◀</button><button class="btn" id="next" aria-label="Ein Jahr vor">▶</button><button class="btn" id="del" hidden>Nummer entfernen</button></div>
+    <output id="out" aria-live="polite"></output>
+    <div class="step"><button class="btn" id="prev" aria-label="Ein Jahr zurück">◀</button><button class="btn" id="next" aria-label="Ein Jahr vor">▶</button></div>
     <div class="msg" id="msg"></div>
   </div>
   <div class="gsw" id="gsw" role="group" aria-label="Ereignisse einer Gruppe hervorheben"></div>
   <div class="chips" id="chips"></div>
-  <p class="src">Reales BIP-Wachstum gegenüber dem Vorjahr in Prozent. Daten: 1963 bis 1995 <a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AT">Weltbank</a>, 1996 bis 2025 <a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=de">Eurostat</a>, Stand Dezember 2026. Einzelne Werte weichen von der Grafik im Buch (S. 38) ab, weil das BIP auch Jahre später noch neu berechnet wird.</p>
+  <p class="src">Jede Nummer steht bei dem Jahr, in dem das Ereignis beginnt. Wie lange es dauert, seht ihr, wenn ihr die Nummer antippt. Reales BIP-Wachstum gegenüber dem Vorjahr in Prozent. Daten: 1963 bis 1995 <a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AT">Weltbank</a>, 1996 bis 2025 <a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=de">Eurostat</a>, Stand Dezember 2026. Einzelne Werte weichen von der Grafik im Buch (S. 38) ab, weil das BIP auch Jahre später noch neu berechnet wird.</p>
 </div>
 
-<section class="task two">
-  <div><h2>1. Kurve lesen und tippen</h2>
-  <p class="time">In der Gruppe, 10 Minuten, ohne nachzuschauen</p></div>
-  <ol>
-    <li>Tippt auf die Kurve und lest die Werte ab. In welchen Jahren ist die Wirtschaft geschrumpft? Wann ist sie am stärksten gewachsen?</li>
-    <li>Sucht in der Kurve je ein Beispiel für <mark>Expansion</mark>, <mark>Boom</mark> und <mark>Rezession</mark>. Die Begriffe stehen im Buch auf S. 36.</li>
-    <li>Setzt die 15 Ereignisse dorthin, wo ihr sie vermutet: zuerst das Ereignis antippen, dann das Jahr in der Kurve. Das ist euer erster Tipp, er darf falsch sein.</li>
-  </ol>
-</section>
-
 <section class="task">
-  <h2>2. Recherchieren</h2>
+  <h2>1. Recherchieren</h2>
   <p class="time">Jede Gruppe übernimmt drei Ereignisse</p>
   <div class="groups" id="groups"></div>
   <div class="cols"><div>
   <h3>Das findet ihr zu jedem Ereignis heraus</h3>
   <ol>
-    <li>Was ist passiert? Wann, wo und wer war beteiligt?</li>
+    <li>Was ist passiert? Wo und wer war beteiligt?</li>
     <li>Auf welchem Weg hat das Österreichs Wirtschaft erreicht? Denkt an Ölpreis, Exporte, Banken und Kredite, Wechselkurse, Konsum oder Staatsausgaben.</li>
     <li>Was macht die Kurve im selben Jahr und im Jahr danach?</li>
     <li>Wie haben Regierung oder Zentralbank reagiert?</li>
   </ol>
-  <p>Nicht jedes Ereignis hinterlässt eine Spur in der Kurve. Findet ihr keine, ist auch das ein Ergebnis. Erklärt dann, warum.</p>
+  <p>Am Ende könnt ihr erklären, warum die Kurve nach dem Ereignis so verlaufen ist. Nicht jedes Ereignis hinterlässt eine Spur in der Kurve. Findet ihr keine, ist auch das ein Ergebnis. Erklärt dann, warum.</p>
   </div><div>
   <h3>Quellen</h3>
   <ul>
@@ -147,14 +137,13 @@ dialog p{margin:0 0 16px;font-weight:600;overflow-wrap:anywhere}
 </section>
 
 <section class="task two">
-  <div><h2>3. Präsentieren</h2>
+  <div><h2>2. Präsentieren</h2>
   <p class="time">5 Minuten pro Gruppe, Reihenfolge A bis E</p></div>
   <ul>
-    <li>Öffnet diese Seite am Beamer, schaltet auf „Präsentationsansicht“ und setzt eure drei Nummern an die richtige Stelle.</li>
+    <li>Öffnet diese Seite am Beamer, schaltet auf „Präsentationsansicht“ und wählt eure Gruppe.</li>
     <li>Erklärt zu jedem Ereignis die Kette vom Ereignis bis zur Kurve.</li>
     <li>Legt euch zum Schluss fest: Welches eurer drei Ereignisse hat die Kurve am stärksten bewegt, und warum?</li>
     <li>Alle in der Gruppe können alle drei Ereignisse erklären.</li>
-    <li>Wer zuhört, vergleicht mit dem eigenen ersten Tipp und verschiebt die Nummern, die falsch liegen.</li>
   </ul>
 </section>
 </main>
@@ -164,16 +153,18 @@ dialog p{margin:0 0 16px;font-weight:600;overflow-wrap:anywhere}
 <script>
 const D={1963:4.1,1964:6.1,1965:3.5,1966:5.6,1967:3.0,1968:4.5,1969:6.3,1970:7.1,1971:5.1,1972:6.2,1973:4.9,1974:3.9,1975:-0.4,1976:4.6,1977:5.1,1978:-0.2,1979:5.4,1980:1.7,1981:-0.1,1982:2.0,1983:3.0,1984:0.1,1985:2.5,1986:2.3,1987:1.4,1988:3.3,1989:3.9,1990:4.4,1991:3.4,1992:2.1,1993:0.5,1994:2.4,1995:2.7,1996:2.2,1997:2.1,1998:3.5,1999:3.8,2000:3.2,2001:1.3,2002:1.5,2003:1.1,2004:2.6,2005:2.3,2006:3.3,2007:3.8,2008:1.5,2009:-3.6,2010:1.8,2011:2.9,2012:0.6,2013:-0.3,2014:0.8,2015:1.3,2016:2.1,2017:2.3,2018:2.5,2019:1.8,2020:-6.3,2021:4.9,2022:5.5,2023:-0.7,2024:-0.3,2025:0.7};
 const E={1:"Zweite Energiekrise",2:"Auflösung des Systems von Bretton Woods",3:"Erste Energiekrise",4:"Finanz-, Euro- und Staatsschuldenkrise",5:"Boom der New Economy (Dotcom)",6:"Währungskrisen",7:"Deficit spending und Wirtschaftsaufschwung",8:"Asien- und Russlandkrise",9:"Terroranschläge vom 11. September und Krieg gegen Afghanistan",10:"Erster Golfkrieg",11:"Zweiter Golfkrieg",12:"Atomkatastrophe von Fukushima",13:"Dritter Golfkrieg",14:"Covid-19-Pandemie",15:"Ukraine-Krieg"};
+const J={1:[1979,1980],2:[1971,1973],3:[1973,1974],4:[2008,2013],5:[1997,2000],6:[1992,1993],7:[1975,0],8:[1997,1998],9:[2001,2001],10:[1980,1988],11:[1990,1991],12:[2011,2011],13:[2003,2003],14:[2020,0],15:[2022,0]};
 const G={
  A:{e:[2,3,7],q:"Mitte der 1970er schrumpft die Wirtschaft und wächst gleich darauf wieder kräftig. Was hat der Staat damit zu tun? Denkt an Keynes."},
  B:{e:[1,10,11],q:"Alle drei Ereignisse haben mit Öl zu tun. Warum reagiert die Kurve trotzdem so unterschiedlich?"},
  C:{e:[5,6,8],q:"Asien und Russland sind weit weg. Wie kann eine Krise von dort nach Österreich kommen, und ist sie das auch? Sucht bei Nr. 6 nach der Krise des Europäischen Währungssystems (EWS)."},
  D:{e:[4,9,13],q:"Terror, Krieg, Bankenkrise: Was davon trifft Österreichs Wirtschaft am härtesten, und warum gerade das?"},
  E:{e:[12,14,15],q:"2022 wächst die Wirtschaft kräftig, obwohl der Ukraine-Krieg beginnt. Danach schrumpft sie zwei Jahre lang. Wie passt das zusammen?"}};
-const grp=n=>Object.keys(G).find(k=>G[k].e.includes(+n)),Y0=1963,Y1=2025,KEY="konjunktur-v1";
-let S={p:{},g:null},act=null,yr=null,armed=false;
-try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.p){for(const n in s.p)if(E[n]&&D[s.p[n]]!==undefined)S.p[n]=s.p[n];if(G[s.g])S.g=s.g}}catch(e){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const grp=n=>Object.keys(G).find(k=>G[k].e.includes(+n)),Y0=1963,Y1=2025,KEY="konjunktur-gruppe";
+const span=n=>{const[a,b]=J[n];return !b?"ab "+a:a==b?""+a:(n==5?"ca. ":"")+a+"–"+b};
+let S={g:null},act=null,yr=null;
+try{const g=localStorage.getItem(KEY);if(G[g])S.g=g}catch(e){}
+const save=()=>{try{S.g?localStorage.setItem(KEY,S.g):localStorage.removeItem(KEY)}catch(e){}};
 const $=i=>document.getElementById(i),fmt=v=>(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(1).replace(".",",")+" %";
 const svg=$("chart");let X,inv;
 
@@ -181,7 +172,7 @@ function draw(){
   const W=Math.max(280,svg.parentNode.clientWidth-parseFloat(getComputedStyle(svg.parentNode).paddingLeft)*2),nar=W<620,beam=document.body.classList.contains("beamer");
   const fs=beam?17:nar?12:15,L=nar?30:48,R=nar?8:16,r=beam?17:nar?11:15;
   X=y=>L+(y-Y0)/(Y1-Y0)*(W-L-R);inv=x=>Math.min(Y1,Math.max(Y0,Math.round((x-L)/(W-L-R)*(Y1-Y0)+Y0)));
-  const pins=Object.entries(S.p).map(([n,y])=>({n:+n,y})).sort((a,b)=>a.y-b.y||a.n-b.n),lanes=[];
+  const pins=Object.keys(J).map(n=>({n:+n,y:J[n][0]})).sort((a,b)=>a.y-b.y||a.n-b.n),lanes=[];
   for(const p of pins){let x=Math.min(W-r-2,Math.max(r+2,X(p.y))),l=0;while(lanes[l]!==undefined&&x-lanes[l]<2*r+3)l++;lanes[l]=x;p.x=x;p.l=l}
   const nl=Math.max(2,lanes.length),top=nl*(2*r+5)+8,H=nar?250:beam?Math.max(300,Math.min(innerHeight*.46,W*.3)):Math.max(300,Math.min(430,W*.32)),bot=fs+16,T=top+H+bot;
   const Y=v=>top+(8-v)/16*H;
@@ -193,38 +184,38 @@ function draw(){
   const area=`M${X(Y0)},${Y(0)} L${pts.join(" ")} L${X(Y1)},${Y(0)}Z`;
   s+=`<path d="${area}" fill="var(--up)" clip-path="url(#u)"/><path d="${area}" fill="var(--down)" clip-path="url(#d)"/><line x1="${L}" x2="${W-R}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--fg)" stroke-width="1.5"/>`;
   s+=`<text x="${L+8}" y="${Y(-2)-5}" font-size="${fs}">Wirtschaft schrumpft</text>`+(nar?"":`<text x="${L+8}" y="${Y(0)-8}" font-size="${fs}" style="fill:var(--fg)">Wirtschaft wächst</text>`);
+  if(act&&J[act][1]>J[act][0]){const[a,b]=J[act];s+=`<rect x="${X(a)}" y="${top}" width="${X(b)-X(a)}" height="${H}" fill="var(--${grp(act)})" opacity=".55"/>`}
+  const off=p=>act?act!=p.n:S.g&&grp(p.n)!=S.g;
   if(yr)s+=`<line x1="${X(yr)}" x2="${X(yr)}" y1="${top}" y2="${top+H}" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="4 4"/>`;
-  for(const p of pins)s+=`<line x1="${p.x}" x2="${X(p.y)}" y1="${top-8-p.l*(2*r+5)}" y2="${Y(D[p.y])}" stroke="var(--${grp(p.n)}l)" stroke-width="1.5"/><circle cx="${X(p.y)}" cy="${Y(D[p.y])}" r="4" fill="var(--${grp(p.n)}l)"/>`;
+  for(const p of pins)s+=`<g opacity="${off(p)?.22:1}"><line x1="${p.x}" x2="${X(p.y)}" y1="${top-8-p.l*(2*r+5)}" y2="${Y(D[p.y])}" stroke="var(--${grp(p.n)}l)" stroke-width="1.5"/><circle cx="${X(p.y)}" cy="${Y(D[p.y])}" r="4" fill="var(--${grp(p.n)}l)"/></g>`;
   s+=`<polyline points="${pts.join(" ")}" fill="none" stroke="var(--fg)" stroke-width="${nar?2:2.5}" stroke-linejoin="round"/>`;
   if(yr)s+=`<circle cx="${X(yr)}" cy="${Y(D[yr])}" r="6" fill="var(--accent)" stroke="#fff" stroke-width="2"/>`;
-  for(const p of pins){const cy=top-8-r-p.l*(2*r+5),g=grp(p.n);s+=`<g class="pin" data-n="${p.n}"><title>${p.n}: ${E[p.n]}, ${p.y}</title><circle cx="${p.x}" cy="${cy}" r="${r}" fill="var(--${g})" stroke="${act==p.n?"var(--fg)":`var(--${g}l)`}" stroke-width="${act==p.n?3:2}"/><text x="${p.x}" y="${cy+r*.36}" text-anchor="middle" font-size="${r*1.05}">${p.n}</text></g>`}
+  for(const p of pins){const cy=top-8-r-p.l*(2*r+5),g=grp(p.n);s+=`<g class="pin" data-n="${p.n}" opacity="${off(p)?.35:1}"><title>${p.n}: ${E[p.n]}, ${span(p.n)}</title><circle cx="${p.x}" cy="${cy}" r="${r}" fill="var(--${g})" stroke="${act==p.n?"var(--fg)":`var(--${g}l)`}" stroke-width="${act==p.n?3:2}"/><text x="${p.x}" y="${cy+r*.36}" text-anchor="middle" font-size="${r*1.05}">${p.n}</text></g>`}
   svg.innerHTML=s;
 }
 function ui(){
   $("chips").className="chips"+(S.g?" filter":"");
-  $("chips").innerHTML=Object.keys(E).map(n=>`<button class="chip${S.g&&grp(n)==S.g?" mine":""}" data-n="${n}" aria-pressed="${act==n}"><span class="no g${grp(n)}">${n}</span><span>${E[n]}</span>${S.p[n]?`<span class="yr">${S.p[n]}</span>`:""}</button>`).join("");
+  $("chips").innerHTML=Object.keys(E).map(n=>`<button class="chip${S.g&&grp(n)==S.g?" mine":""}" data-n="${n}" aria-pressed="${act==n}"><span class="no g${grp(n)}">${n}</span><span>${E[n]}</span><span class="yr">${span(n)}</span></button>`).join("");
   document.querySelectorAll("#gsw button").forEach(b=>b.setAttribute("aria-pressed",(S.g||"")==b.dataset.g));
   document.querySelectorAll(".grp").forEach(e=>{const on=e.dataset.g==S.g;e.classList.toggle("sel",on);const b=e.querySelector("button");b.setAttribute("aria-pressed",on);b.textContent=on?"Unsere Gruppe ✓":"Das sind wir"});
-  $("out").textContent=yr?`${yr}: ${fmt(D[yr])}`:"Jahr antippen";
-  const m=$("msg");m.classList.toggle("on",!!act);
-  m.textContent=!act?"Ereignis antippen, dann das Jahr in der Kurve.":S.p[act]?armed?`Nr. ${act} sitzt bei ${S.p[act]}. Tippt auf ein anderes Jahr oder verschiebt mit den Pfeilen.`:`Nr. ${act} sitzt bei ${S.p[act]}. Mit den Pfeilen könnt ihr verschieben.`:`Nr. ${act}: Tippt jetzt in der Kurve auf das Jahr.`;
-  $("del").hidden=!(act&&S.p[act]);$("clear").disabled=!Object.keys(S.p).length;$("prev").disabled=!yr||yr==Y0;$("next").disabled=!yr||yr==Y1;
+  $("out").textContent=yr?`${yr}: ${fmt(D[yr])}`:"1963 bis 2025";
+  const m=$("msg");m.classList.toggle("on",!!act);m.textContent=act?`Nr. ${act}, ${span(act)}: ${E[act]}`:"Tippt auf eine Nummer oder auf ein Jahr in der Kurve.";
+  $("prev").disabled=!yr||yr==Y0;$("next").disabled=!yr||yr==Y1;
 }
 const all=()=>{ui();draw()};
-function setY(y,step){yr=y;if(act&&(armed||step)){S.p[act]=y;armed=false;save()}else act=null;all()}
-function pick(n){n=+n;if(act===n)act=null;else{act=n;armed=true;if(S.p[n])yr=S.p[n]}all()}
-svg.addEventListener("click",e=>{const p=e.target.closest(".pin");if(p&&!(act&&armed))return pick(p.dataset.n);const b=svg.getBoundingClientRect();setY(inv((e.clientX-b.left)*svg.viewBox.baseVal.width/b.width))});
+function setY(y){yr=y;all()}
+function setYc(y){act=null;setY(y)}
+function pick(n){n=+n;if(act===n){act=null;yr=null}else{act=n;yr=J[n][0]}all()}
+svg.addEventListener("click",e=>{const p=e.target.closest(".pin");if(p)return pick(p.dataset.n);const b=svg.getBoundingClientRect();setYc(inv((e.clientX-b.left)*svg.viewBox.baseVal.width/b.width))});
 $("chips").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;const n=c.dataset.n;pick(n);document.querySelector(`.chip[data-n="${n}"]`).focus({preventScroll:true});
   if(act&&svg.getBoundingClientRect().top<-60)svg.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});
-$("prev").onclick=()=>setY(yr-1,1);$("next").onclick=()=>setY(yr+1,1);
-$("del").onclick=()=>{delete S.p[act];act=null;save();all()};
-let sure=0;$("clear").onclick=e=>{const b=e.currentTarget;if(!sure){sure=setTimeout(()=>{sure=0;b.textContent="Alle Nummern entfernen"},4000);b.textContent="Wirklich alle entfernen?";return}clearTimeout(sure);sure=0;b.textContent="Alle Nummern entfernen";S.p={};act=null;save();all()};
+$("prev").onclick=()=>setY(yr-1);$("next").onclick=()=>setY(yr+1);
 $("beam").onclick=e=>{const on=document.body.classList.toggle("beamer");e.currentTarget.setAttribute("aria-pressed",on);scrollTo(0,0);draw()};
 $("qrb").onclick=()=>$("qr").showModal();$("qrc").onclick=()=>$("qr").close();
 $("gsw").innerHTML="<span>Gruppe</span>"+Object.keys(G).map(k=>`<button class="g${k}" data-g="${k}">${k}</button>`).join("")+`<button data-g="">Alle</button>`;
-$("gsw").addEventListener("click",e=>{const b=e.target.closest("button");if(b){S.g=b.dataset.g||null;save();ui()}});
+$("gsw").addEventListener("click",e=>{const b=e.target.closest("button");if(b){S.g=b.dataset.g||null;act=yr=null;save();all()}});
 $("groups").innerHTML=Object.entries(G).map(([k,g])=>`<div class="grp" data-g="${k}"><h4 class="g${k}">Gruppe ${k}</h4><ul>${g.e.map(n=>`<li><b>${n}</b><span>${E[n]}</span></li>`).join("")}</ul><p>${g.q}</p><button class="btn">Das sind wir</button></div>`).join("");
-$("groups").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const k=b.closest(".grp").dataset.g;S.g=S.g==k?null:k;save();ui()});
+$("groups").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const k=b.closest(".grp").dataset.g;S.g=S.g==k?null:k;act=yr=null;save();all()});
 addEventListener("resize",draw);all();if(document.fonts)document.fonts.ready.then(draw);
 </script>
 </body>
