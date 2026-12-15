@@ -33,6 +33,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .btn:disabled{opacity:.4;cursor:default}
 :focus-visible{outline:3px solid var(--fg);outline-offset:2px}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:clamp(12px,1.5vw,22px)}
+.ct{font-size:1.25em;margin:0}.cs{margin:.1em 0 .6em;color:var(--muted)}body.beamer .ct{font-size:1.3em}body.beamer .cs{margin-bottom:.2em}
 #chart{display:block;width:100%;touch-action:manipulation;cursor:crosshair;user-select:none;-webkit-user-select:none}
 #chart text{font-family:var(--mono);fill:var(--muted)}
 #chart .pin{cursor:pointer}#chart .pin text{font-family:var(--display);font-weight:700;fill:var(--fg)}
@@ -87,12 +88,14 @@ dialog p{margin:0 0 16px;font-weight:600;overflow-wrap:anywhere}
 <div class="wrap">
 <header>
   <div><h1>Warum ging es auf und ab?</h1>
-  <p class="sub">Österreichs Wirtschaftswachstum von 1963 bis 2025. Geo Spots 7/8, Kapitel 2.5</p></div>
+  <p class="sub">Geo Spots 7/8, Kapitel 2.5: Wachstum und Konjunktur</p></div>
   <div class="tools"><button class="btn" id="qrb">QR-Code</button><button class="btn" id="beam" aria-pressed="false">Präsentationsansicht</button></div>
 </header>
 
 <main>
 <div class="panel">
+  <h2 class="ct">Wirtschaftswachstum in Österreich in Prozent, 1963 bis 2025</h2>
+  <p class="cs">Um so viel ist das reale BIP im Vergleich zum Vorjahr gewachsen (+) oder geschrumpft (−).</p>
   <svg id="chart" role="img" aria-label="Liniendiagramm: reales BIP-Wachstum in Österreich in Prozent, 1963 bis 2025"></svg>
   <div class="read">
     <output id="out" aria-live="polite"></output>
@@ -101,7 +104,7 @@ dialog p{margin:0 0 16px;font-weight:600;overflow-wrap:anywhere}
   </div>
   <div class="gsw" id="gsw" role="group" aria-label="Ereignisse einer Gruppe hervorheben"></div>
   <div class="chips" id="chips"></div>
-  <p class="src">Jede Nummer steht bei dem Jahr, in dem das Ereignis beginnt. Wie lange es dauert, seht ihr, wenn ihr die Nummer antippt. Reales BIP-Wachstum gegenüber dem Vorjahr in Prozent. Daten: 1963 bis 1995 <a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AT">Weltbank</a>, 1996 bis 2025 <a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=de">Eurostat</a>, Stand Dezember 2026. Einzelne Werte weichen von der Grafik im Buch (S. 38) ab, weil das BIP auch Jahre später noch neu berechnet wird.</p>
+  <p class="src">Jede Nummer steht bei dem Jahr, in dem das Ereignis beginnt. Wie lange es dauert, seht ihr, wenn ihr die Nummer antippt. Daten: 1963 bis 1995 <a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AT">Weltbank</a>, 1996 bis 2025 <a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=de">Eurostat</a>, Stand Dezember 2026. Einzelne Werte weichen von der Grafik im Buch (S. 38) ab, weil das BIP auch Jahre später noch neu berechnet wird.</p>
 </div>
 
 <section class="task">
@@ -132,7 +135,7 @@ dialog p{margin:0 0 16px;font-weight:600;overflow-wrap:anywhere}
     <li><b>Ereignis</b>1989 fällt der Eiserne Vorhang, 1990 wird Deutschland wiedervereinigt.</li>
     <li><b>Weg nach Österreich</b>Osteuropa öffnet sich für den Handel, in Deutschland steigt die Nachfrage.</li>
     <li><b>Wirkung</b>Österreichische Betriebe verkaufen mehr ins Ausland und produzieren mehr.</li>
-    <li><b>Kurve</b>1990 wächst die Wirtschaft um 4,4 Prozent, 1991 um 3,4 Prozent.</li>
+    <li><b>Kurve</b>1990 wächst die Wirtschaft um 4,3 Prozent, 1991 um 3,4 Prozent.</li>
   </ol>
 </section>
 
@@ -151,7 +154,7 @@ dialog p{margin:0 0 16px;font-weight:600;overflow-wrap:anywhere}
 <dialog id="qr" aria-label="QR-Code zu dieser Seite"><svg viewBox="0 0 328 328" class="segno"><g transform="scale(8)"><path fill="#fff" d="M0 0h41v41h-41z"/><path class="qrline" stroke="#2f3b49" d="M2 2.5h7m2 0h2m3 0h1m2 0h1m3 0h1m6 0h1m1 0h7m-37 1h1m5 0h1m2 0h1m1 0h1m2 0h2m1 0h1m2 0h1m1 0h3m1 0h2m2 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m4 0h3m4 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m3 0h1m3 0h2m4 0h5m3 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m3 0h2m2 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h1m7 0h2m2 0h2m2 0h2m1 0h1m2 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h1m1 0h1m1 0h1m4 0h7m2 0h1m-27 1h1m1 0h5m2 0h2m2 0h1m2 0h1m2 0h1m1 0h1m1 0h1m1 0h3m2 0h5m-35 1h5m2 0h2m1 0h2m2 0h2m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m6 0h1m-36 1h1m3 0h3m1 0h9m2 0h1m1 0h1m3 0h4m1 0h7m-36 1h1m1 0h1m3 0h1m2 0h2m1 0h3m3 0h4m1 0h1m1 0h3m3 0h1m3 0h1m-36 1h6m2 0h7m1 0h1m1 0h1m2 0h1m1 0h7m1 0h5m-36 1h5m1 0h1m2 0h1m1 0h1m3 0h1m1 0h3m1 0h3m3 0h1m2 0h1m3 0h1m-36 1h5m1 0h1m1 0h8m2 0h1m1 0h1m1 0h1m1 0h1m1 0h4m1 0h3m1 0h2m-37 1h2m1 0h3m1 0h2m3 0h1m1 0h2m7 0h2m2 0h1m1 0h1m1 0h2m2 0h2m-37 1h1m1 0h5m2 0h2m1 0h3m3 0h5m1 0h7m1 0h1m1 0h2m-36 1h2m2 0h1m2 0h1m2 0h2m1 0h1m1 0h2m4 0h1m3 0h2m1 0h1m2 0h1m1 0h3m-36 1h4m1 0h2m1 0h4m1 0h1m4 0h1m1 0h5m1 0h2m1 0h4m2 0h2m-36 1h1m3 0h1m1 0h1m3 0h1m1 0h2m1 0h1m4 0h1m1 0h1m2 0h1m2 0h2m5 0h1m-37 1h2m2 0h6m2 0h2m3 0h1m4 0h2m1 0h2m2 0h2m1 0h3m-32 1h2m4 0h1m2 0h1m3 0h6m1 0h1m4 0h2m3 0h1m-33 1h2m3 0h2m7 0h3m3 0h1m4 0h2m3 0h3m2 0h1m-37 1h1m3 0h2m1 0h3m1 0h2m4 0h6m3 0h2m1 0h1m1 0h2m2 0h1m-35 1h4m1 0h7m2 0h2m2 0h1m1 0h1m2 0h3m2 0h2m1 0h1m1 0h1m1 0h1m-37 1h1m1 0h4m1 0h1m1 0h1m2 0h2m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m-32 1h1m2 0h1m1 0h2m1 0h3m1 0h1m2 0h3m1 0h1m1 0h1m2 0h1m1 0h2m2 0h2m3 0h2m-37 1h1m3 0h1m7 0h2m1 0h1m3 0h3m2 0h1m1 0h1m1 0h1m2 0h1m3 0h1m-36 1h1m2 0h1m1 0h2m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h3m1 0h8m-28 1h2m2 0h1m3 0h1m1 0h2m2 0h2m3 0h2m3 0h2m1 0h1m-36 1h7m3 0h2m3 0h2m1 0h1m3 0h1m1 0h2m2 0h1m1 0h1m1 0h1m1 0h3m-37 1h1m5 0h1m1 0h4m2 0h1m4 0h1m3 0h1m4 0h1m3 0h2m1 0h2m-37 1h1m1 0h3m1 0h1m1 0h1m2 0h1m3 0h1m2 0h1m1 0h6m1 0h6m1 0h3m-37 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h5m3 0h1m2 0h2m1 0h4m1 0h1m1 0h2m-36 1h1m1 0h3m1 0h1m1 0h1m3 0h1m5 0h1m1 0h3m5 0h1m4 0h1m2 0h1m-37 1h1m5 0h1m2 0h2m2 0h2m1 0h1m4 0h3m2 0h4m2 0h1m3 0h1m-37 1h7m1 0h2m4 0h1m1 0h2m4 0h5m2 0h1m2 0h5"/></g></svg><p>bernhardgmeiner.github.io/magisches-vieleck/konjunktur</p><button class="btn" id="qrc">Schließen</button></dialog>
 
 <script>
-const D={1963:4.1,1964:6.1,1965:3.5,1966:5.6,1967:3.0,1968:4.5,1969:6.3,1970:7.1,1971:5.1,1972:6.2,1973:4.9,1974:3.9,1975:-0.4,1976:4.6,1977:5.1,1978:-0.2,1979:5.4,1980:1.7,1981:-0.1,1982:2.0,1983:3.0,1984:0.1,1985:2.5,1986:2.3,1987:1.4,1988:3.3,1989:3.9,1990:4.4,1991:3.4,1992:2.1,1993:0.5,1994:2.4,1995:2.7,1996:2.2,1997:2.1,1998:3.5,1999:3.8,2000:3.2,2001:1.3,2002:1.5,2003:1.1,2004:2.6,2005:2.3,2006:3.3,2007:3.8,2008:1.5,2009:-3.6,2010:1.8,2011:2.9,2012:0.6,2013:-0.3,2014:0.8,2015:1.3,2016:2.1,2017:2.3,2018:2.5,2019:1.8,2020:-6.3,2021:4.9,2022:5.5,2023:-0.7,2024:-0.3,2025:0.7};
+const D={1963:4.1,1964:6.1,1965:3.5,1966:5.6,1967:3.0,1968:4.5,1969:6.3,1970:7.1,1971:5.1,1972:6.2,1973:4.9,1974:3.9,1975:-0.4,1976:4.6,1977:5.1,1978:-0.2,1979:5.4,1980:1.7,1981:-0.1,1982:2.0,1983:3.0,1984:0.1,1985:2.5,1986:2.3,1987:1.4,1988:3.3,1989:3.9,1990:4.3,1991:3.4,1992:2.1,1993:0.5,1994:2.4,1995:2.7,1996:2.2,1997:2.1,1998:3.5,1999:3.8,2000:3.2,2001:1.3,2002:1.5,2003:1.1,2004:2.6,2005:2.3,2006:3.3,2007:3.8,2008:1.5,2009:-3.6,2010:1.8,2011:2.9,2012:0.6,2013:-0.3,2014:0.8,2015:1.3,2016:2.1,2017:2.3,2018:2.5,2019:1.8,2020:-6.3,2021:4.9,2022:5.5,2023:-0.7,2024:-0.3,2025:0.7};
 const E={1:"Zweite Energiekrise",2:"Auflösung des Systems von Bretton Woods",3:"Erste Energiekrise",4:"Finanz-, Euro- und Staatsschuldenkrise",5:"Boom der New Economy (Dotcom)",6:"Währungskrisen",7:"Deficit spending und Wirtschaftsaufschwung",8:"Asien- und Russlandkrise",9:"Terroranschläge vom 11. September und Krieg gegen Afghanistan",10:"Erster Golfkrieg",11:"Zweiter Golfkrieg",12:"Atomkatastrophe von Fukushima",13:"Dritter Golfkrieg",14:"Covid-19-Pandemie",15:"Ukraine-Krieg"};
 const J={1:[1979,1980],2:[1971,1973],3:[1973,1974],4:[2008,2013],5:[1997,2000],6:[1992,1993],7:[1975,0],8:[1997,1998],9:[2001,2001],10:[1980,1988],11:[1990,1991],12:[2011,2011],13:[2003,2003],14:[2020,0],15:[2022,0]};
 const G={
@@ -170,16 +173,16 @@ const svg=$("chart");let X,inv;
 
 function draw(){
   const W=Math.max(280,svg.parentNode.clientWidth-parseFloat(getComputedStyle(svg.parentNode).paddingLeft)*2),nar=W<620,beam=document.body.classList.contains("beamer");
-  const fs=beam?17:nar?12:15,L=nar?30:48,R=nar?8:16,r=beam?17:nar?11:15;
+  const fs=beam?17:nar?12:15,L=nar?46:beam?72:62,R=nar?8:16,r=beam?17:nar?11:15;
   X=y=>L+(y-Y0)/(Y1-Y0)*(W-L-R);inv=x=>Math.min(Y1,Math.max(Y0,Math.round((x-L)/(W-L-R)*(Y1-Y0)+Y0)));
   const pins=Object.keys(J).map(n=>({n:+n,y:J[n][0]})).sort((a,b)=>a.y-b.y||a.n-b.n),lanes=[];
   for(const p of pins){let x=Math.min(W-r-2,Math.max(r+2,X(p.y))),l=0;while(lanes[l]!==undefined&&x-lanes[l]<2*r+3)l++;lanes[l]=x;p.x=x;p.l=l}
-  const nl=Math.max(2,lanes.length),top=nl*(2*r+5)+8,H=nar?250:beam?Math.max(300,Math.min(innerHeight*.46,W*.3)):Math.max(300,Math.min(430,W*.32)),bot=fs+16,T=top+H+bot;
+  const nl=Math.max(2,lanes.length),top=nl*(2*r+5)+8,H=nar?250:beam?Math.max(300,Math.min(innerHeight*.38,W*.3)):Math.max(300,Math.min(430,W*.32)),bot=fs+16,T=top+H+bot;
   const Y=v=>top+(8-v)/16*H;
   svg.setAttribute("viewBox",`0 0 ${W} ${T}`);svg.style.height=T+"px";
   const ys=Object.keys(D).map(Number),pts=ys.map(y=>`${X(y).toFixed(1)},${Y(D[y]).toFixed(1)}`);
   let s=`<defs><clipPath id="u"><rect x="0" y="${top}" width="${W}" height="${H/2}"/></clipPath><clipPath id="d"><rect x="0" y="${Y(0)}" width="${W}" height="${H/2}"/></clipPath></defs>`;
-  for(let v=-8;v<=8;v+=nar?4:2)s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--grid)"/><text x="${L-6}" y="${Y(v)+fs*.35}" text-anchor="end" font-size="${fs*.9}">${v<0?"−"+-v:v}</text>`;
+  for(let v=-8;v<=8;v+=nar?4:2)s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--grid)"/><text x="${L-6}" y="${Y(v)+fs*.35}" text-anchor="end" font-size="${fs*.9}">${v>0?"+"+v:v<0?"−"+-v:v} %</text>`;
   for(let y=1965;y<=2025;y+=5){const big=y%10==0;s+=`<line x1="${X(y)}" x2="${X(y)}" y1="${top}" y2="${top+H}" stroke="var(--grid)" stroke-width="${big?1.5:.7}"/>`;if(big||!nar)s+=`<text x="${X(y)}" y="${T-6}" text-anchor="${y==2025?"end":"middle"}" ${y==2025?`dx="${fs}"`:""} font-size="${fs*.9}">${y}</text>`}
   const area=`M${X(Y0)},${Y(0)} L${pts.join(" ")} L${X(Y1)},${Y(0)}Z`;
   s+=`<path d="${area}" fill="var(--up)" clip-path="url(#u)"/><path d="${area}" fill="var(--down)" clip-path="url(#d)"/><line x1="${L}" x2="${W-R}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--fg)" stroke-width="1.5"/>`;
